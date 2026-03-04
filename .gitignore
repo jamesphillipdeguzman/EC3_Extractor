@@ -5,4 +5,5 @@
 venv*/
 debug_output/
 *.egg-info/
+pathway_extractor.egg-info
 pathway_extractor/configs/format_auto_generated.json
