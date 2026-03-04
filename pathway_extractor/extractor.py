@@ -1095,10 +1095,10 @@ def process_zip(zip_path: str, jsonl_out: str, max_files: int = None, filename_f
     records = extract_records_from_zip(zip_path, max_files, filename_filter)
     write_records_to_jsonl(records, jsonl_out)
     print(f"Done. JSONL output -> {jsonl_out}")
-    args = parser.parse_args()
+    # args = parser.parse_args()
 
-    process_zip(args.zip_path, args.jsonl_out, filename_filter=args.filename_filter)
+    # process_zip(args.zip_path, args.jsonl_out, filename_filter=args.filename_filter)
 
 
-if __name__ == "__main__":
-    main()
+# if __name__ == "__main__":
+    # main()
